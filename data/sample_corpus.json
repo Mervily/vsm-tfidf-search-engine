@@ -1,0 +1,86 @@
+[
+  {
+    "doc_id": 1,
+    "title": "Vektör Uzayı Modeli ve Kosinüs Benzerliği",
+    "category": "Bilgi Erişimi",
+    "content": "Vektör uzayı modeli dokümanları ve sorguları yüksek boyutlu terim uzayında vektör olarak temsil eder. İki vektör arasındaki açının kosinüsü benzerlik ölçütü olarak kullanılır."
+  },
+  {
+    "doc_id": 2,
+    "title": "TF-IDF Ağırlıklandırma Matematiği",
+    "category": "Bilgi Erişimi",
+    "content": "TF-IDF algoritması bir terimin doküman içindeki sıklığı ile koleksiyondaki nadirliğini birleştirir. Ters doküman frekansı yaygın kelimelerin etkisini azaltır."
+  },
+  {
+    "doc_id": 3,
+    "title": "Uzun ve Tekrarlı Doküman (Spam / Verbose Test)",
+    "category": "Test Verisi",
+    "content": "Vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği vektör uzayı modeli kosinüs benzerliği. Bu belge çok uzun tutulmuş olup içinde veritabanı indeksleme, bulut bilişim, ağ güvenliği, mikroservis mimarisi, işletim sistemleri, derleyici tasarımı, yapay sinir ağları, blokzincir protokolleri ve dağıtık sistemler hakkında konu dışı onlarca ek cümle barındırmaktadır."
+  },
+  {
+    "doc_id": 4,
+    "title": "SMART Notasyonu ve ltc.ntc Şeması",
+    "category": "Bilgi Erişimi",
+    "content": "SMART ağırlıklandırma şeması doküman ve sorgu vektörlerinin nasıl ölçekleneceğini belirler. ltc.ntc şeması logaritmik terim frekansı ve L2 öklid normu kullanarak uzun doküman yanlılığını giderir."
+  },
+  {
+    "doc_id": 5,
+    "title": "Seyrek Matris ve Ters İndeks Yapıları",
+    "category": "Veri Yapıları",
+    "content": "Büyük ölçekli arama motorlarında terim-doküman matrisi çoğunlukla sıfırlardan oluşur. Seyrek matris ve ters indeks kullanımı bellek tüketimini düşürür ve nokta çarpımı hızlandırır."
+  },
+  {
+    "doc_id": 6,
+    "title": "L2 Öklid Normalizasyonu ve Doküman Uzunluğu",
+    "category": "Bilgi Erişimi",
+    "content": "Normalizasyon uygulanmayan vektör uzayı modellerinde uzun dokümanlar daha fazla terim içerdiği için haksız yere yüksek skor alır. L2 normu her vektörü birim uzunluğa indirger."
+  },
+  {
+    "doc_id": 7,
+    "title": "Doğal Dil İşleme ve Tokenization Adımları",
+    "category": "Metin Analitiği",
+    "content": "Metin analitiği boru hattında tokenization, küçük harfe dönüştürme ve stop-word temizliği arama motorunun doğruluğunu doğrudan etkiler."
+  },
+  {
+    "doc_id": 8,
+    "title": "nnc.atc Şeması ve Artırılmış Terim Frekansı",
+    "category": "Bilgi Erişimi",
+    "content": "nnc.atc şemasında doküman tarafında ters doküman frekansı hesaplanmazken sorgu tarafında artırılmış terim frekansı ile sorgu terimlerinin ağırlığı dengelenir."
+  },
+  {
+    "doc_id": 9,
+    "title": "Arama Motorlarında Değerlendirme Metrikleri",
+    "category": "Bilgi Erişimi",
+    "content": "Bilgi erişim sistemlerinin başarısı Precision@K, Recall ve NDCG metrikleri ile ölçülür. İlk 10 sonuç kalitesi kullanıcı deneyimi açısından kritiktir."
+  },
+  {
+    "doc_id": 10,
+    "title": "BM25 ve Olasılıksal Erişim Modelleri",
+    "category": "Bilgi Erişimi",
+    "content": "Klasik vektör uzayı modelinin ötesinde BM25 algoritması doküman uzunluğu doygunluğu parametreleri kullanarak modern arama motorlarında yüksek başarı sağlar."
+  },
+  {
+    "doc_id": 11,
+    "title": "İlişkisel Veritabanı İndeksleme Teknikleri",
+    "category": "Veritabanı",
+    "content": "B-Tree ve Hash indeksler SQL sorgularında disk okuma maliyetini azaltır ancak tam metin aramalarında ters indeks yapıları çok daha verimlidir."
+  },
+  {
+    "doc_id": 12,
+    "title": "Kosinüs Benzerliği ile Öklid Mesafesi Farkı",
+    "category": "Matematik",
+    "content": "Öklid mesafesi vektörlerin büyüklüğüne duyarlıdır. Kosinüs benzerliği ise vektörlerin yönüne odaklandığı için metin madenciliğinde tercih edilir."
+  },
+  {
+    "doc_id": 13,
+    "title": "Python ile Yüksek Performanslı Metin İşleme",
+    "category": "Yazılım Mühendisliği",
+    "content": "Sözlük tabanlı seyrek vektör temsilleri ve nokta çarpımı optimizasyonu harici kütüphane olmadan hızlı arama motoru prototipleri geliştirmeyi sağlar."
+  },
+  {
+    "doc_id": 14,
+    "title": "Kapsamlı Bilgi Erişimi Ders Notları (Çok Uzun Belge)",
+    "category": "Test Verisi",
+    "content": "Arama motoru mimarisi tarayıcı, indeksleyici ve sorgu işlemcisi bileşenlerinden oluşur. Vektör uzayı modeli temellerinde kosinüs benzerliği hesaplanır. Bunun yanında web güvenliği, HTTP protokolleri, dağıtık önbellekleme, konteyner orkestrasyonu, yazılım test otomasyonu, çevik proje yönetimi ve mikroservis haberleşme desenleri gibi pek çok farklı konu bu uzun raporda detaylandırılmıştır."
+  }
+]
