@@ -28,6 +28,18 @@ cd vsm-tfidf-search-engine
 
 ## Kullanım
 
+### 1. Web Arayüzü (Önerilen)
+
+Tarayıcı üzerinden arama yapmak, `ltc.ntc` / `nnc.atc` / `ntn.ntn` şemalarını yan yana kıyaslamak ve seyrek matris istatistiklerini görmek için:
+
+```bash
+python web_ui.py
+```
+
+Sunucu varsayılan olarak `http://127.0.0.1:8000` adresinde açılır.
+
+### 2. Komut Satırı Arayüzü (CLI)
+
 Etkileşimli komut satırı arayüzünü (CLI) başlatmak için:
 
 ```bash
@@ -61,6 +73,8 @@ python -m unittest discover -s tests -v
 ```text
 .
 ├── cli.py                   # Etkileşimli komut satırı arayüzü
+├── web_ui.py                # Harici bağımlılıksız tarayıcı tabanlı web arayüzü
+├── benchmark_report.md      # Üretilmiş SMART şemaları karşılaştırma raporu
 ├── data/
 │   └── sample_corpus.json   # Örnek Türkçe doküman koleksiyonu
 ├── src/
