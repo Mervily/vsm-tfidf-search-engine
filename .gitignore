@@ -1,7 +1,10 @@
 __pycache__/
 *.pyc
+.pytest_cache/
 .vs/
 env/
+venv/
 .venv/
+.env
 *.sln
-*.pyproj 
+*.pyproj
