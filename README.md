@@ -36,7 +36,7 @@ Tarayıcı üzerinden arama yapmak, `ltc.ntc` / `nnc.atc` / `ntn.ntn` şemaları
 python web_ui.py
 ```
 
-Sunucu varsayılan olarak `http://127.0.0.1:8000` adresinde açılır.
+Sunucu varsayılan olarak `http://127.0.0.1:8000` adresinde açılır (farklı port için `python web_ui.py --port 8080`, tarayıcıyı otomatik açmamak için `--no-browser` kullanabilirsiniz).
 
 ### 2. Komut Satırı Arayüzü (CLI)
 
@@ -59,6 +59,10 @@ Program açıldığında `data/sample_corpus.json` veri setini yükler ve varsay
 | `:report` | Varsayılan benchmark sorguları için `benchmark_report.md` dosyasını oluşturur |
 | `:help` | Kullanılabilir komutların özetini gösterir |
 | `:quit` | Programdan çıkar (`:q` veya `exit` de kullanılabilir) |
+
+## Karşılaştırma Raporu
+
+Varsayılan benchmark sorguları için `ltc.ntc`, `nnc.atc` ve `ntn.ntn` şemalarının Top-10 sonuç ve L2 uzunluk normalizasyonu karşılaştırmasını doğrudan [`benchmark_report.md`](benchmark_report.md) dosyasında inceleyebilirsiniz.
 
 ## Testleri Çalıştırma
 
